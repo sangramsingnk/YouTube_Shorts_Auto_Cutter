@@ -1,0 +1,2 @@
+# No third-party Python packages needed.
+# FFmpeg and ffprobe are external command-line programs, not pip packages.
